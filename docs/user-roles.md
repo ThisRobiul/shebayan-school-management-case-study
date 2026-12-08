@@ -5,7 +5,7 @@
 | Role label | Permitted work | Boundary |
 | --- | --- | --- |
 | Teacher | edits assigned scores | Assigned scope and permitted operation only |
-| Exam | office reviews a batch | Assigned scope and permitted operation only |
+| Exam office | reviews a batch | Assigned scope and permitted operation only |
 | Institute | approver publishes | Assigned scope and permitted operation only |
 | Guardian | sees only linked student results | Assigned scope and permitted operation only |
 
