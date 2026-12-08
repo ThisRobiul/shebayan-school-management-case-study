@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/v1/result-batches",
+  "request": {
+    "session": 2026,
+    "class": 8,
+    "grade_version": 2
+  },
+  "response": {
+    "id": "synthetic-101",
+    "state": "REVIEW",
+    "version": 1
+  },
+  "example": "synthetic"
+}

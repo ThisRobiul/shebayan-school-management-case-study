@@ -1,0 +1,14 @@
+sequenceDiagram
+    actor U as Exam Officer
+    participant A as Result and grading service
+    participant S as Session and score store
+    U->>A: POST /v1/result-batches
+    A->>S: Check scope, key and current state
+    alt First valid write
+        S-->>A: Commit and return REVIEW
+    else Same key and payload
+        S-->>A: Return recorded result
+    else Version or payload conflict
+        S-->>A: Reject update
+    end
+    A-->>U: Record, replay or conflict

@@ -1,0 +1,7 @@
+stateDiagram-v2
+    [*] --> Draft
+    Draft --> Submitted
+    Submitted --> Reviewed
+    Reviewed --> Published
+    Submitted --> ReturnedForCorrection
+    Published --> Superseded

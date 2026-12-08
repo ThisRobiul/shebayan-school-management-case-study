@@ -1,0 +1,32 @@
+erDiagram
+    RESULT_BATCH ||--o{ SCORE_ENTRY : relates_to
+    RESULT_BATCH ||--o{ GRADE_RULE_VERSION : relates_to
+    RESULT_BATCH ||--o{ PUBLISHED_RESULT : relates_to
+    RESULT_BATCH {
+        uuid id PK
+        string institute_id
+        string session_id
+        string class_id
+        string status
+    }
+    SCORE_ENTRY {
+        uuid id PK
+        string result_batch_id
+        string enrollment_id
+        string subject_id
+        int score
+    }
+    GRADE_RULE_VERSION {
+        uuid id PK
+        string result_batch_id
+        int rule_version
+        string scale_json
+        string effective_at
+    }
+    PUBLISHED_RESULT {
+        uuid id PK
+        string result_batch_id
+        string enrollment_id
+        int release_version
+        string grade
+    }
